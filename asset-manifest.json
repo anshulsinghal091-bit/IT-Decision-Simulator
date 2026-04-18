@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/IT-Decision-Simulator/static/css/main.5f4803c5.css",
+    "main.js": "/IT-Decision-Simulator/static/js/main.cede92d0.js",
+    "index.html": "/IT-Decision-Simulator/index.html",
+    "main.5f4803c5.css.map": "/IT-Decision-Simulator/static/css/main.5f4803c5.css.map",
+    "main.cede92d0.js.map": "/IT-Decision-Simulator/static/js/main.cede92d0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5f4803c5.css",
+    "static/js/main.cede92d0.js"
+  ]
+}
